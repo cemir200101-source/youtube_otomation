@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual env
+.venv/
+env/
+venv/
+
+# Credentials & tokens (NEVER commit)
+credentials/
+*token*.json
+client_secret*.json
+
+# Local logs & media
+logs/
+assets/audio/
+assets/videos/
+
+# OS junk
+.DS_Store
+Thumbs.db

@@ -1,0 +1,13 @@
+flask
+python-telegram-bot==20.4
+openai
+moviepy
+gTTS
+google-api-python-client
+google-auth-oauthlib
+google-auth-httplib2
+schedule
+requests
+pydub
+python-dotenv
+gunicorn
