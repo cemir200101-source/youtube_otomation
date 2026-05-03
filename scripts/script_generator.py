@@ -22,7 +22,6 @@ def _fallback(topic:str):
     }
 
 def _sentences(text:str):
-    # Basit ve sağlam bir cümleleyici
     parts = re.split(r'(?<=[.!?])\s+', text.strip())
     return [p.strip() for p in parts if p.strip()]
 

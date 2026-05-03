@@ -39,6 +39,5 @@ def publish():
         return jsonify({"status":"error","error":str(e)})
 
 if __name__ == "__main__":
-    # ⚠️ Burada KESİNLİKLE publish() çağırma; sadece sunucuyu çalıştır.
     app.run(host="0.0.0.0", port=5000, debug=False)
 
